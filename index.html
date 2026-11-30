@@ -7,7 +7,13 @@
     <link rel="shortcut icon" href="2026_11_29_0tv_Kleki.png" type="image" />
   </head>
   <style>
-                    body {
+                    html {
+        overflow-x: clip;
+      }
+
+      body {
+        box-sizing: border-box;
+        max-width: 100%;
         overflow-x: hidden;
         overflow-y: auto;
         background-color: #212135;
@@ -134,6 +140,10 @@
     background-position: -20px -20px, 20px 20px, 0 0, 0 0;
     background-size: 80px 80px, 80px 80px, 40px 40px, 80px 80px;
                     opacity: 0.9;
+                    }
+                    pre {
+                      white-space: pre-wrap;
+                      overflow-wrap: anywhere;
                     }
                     .introduction pre{
                       color: white;
